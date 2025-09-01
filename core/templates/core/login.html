@@ -1,0 +1,22 @@
+{% extends "core/base.html" %}
+
+
+{% block content %}
+
+    <h3>Login</h3>
+     <form action="" method="post">
+        {% csrf_token %}
+        <div class="mb-3">
+            <label for="">username</label>
+            <input type="text" name="username" class="form-control" id="">
+        </div>
+        <div class="mb-3">
+            <label for="">password</label>
+            <input type="password" name="password" class="form-control" id="">
+        </div>
+
+        <button type="submit" class="btn btn-primary">login</button>
+     </form>
+    
+{% endblock  %}
+    
